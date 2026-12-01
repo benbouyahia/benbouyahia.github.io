@@ -96,8 +96,8 @@ function Hero() {
             {identity.role}
           </p>
           <p className="hero-lede hero-enter">
-            I work across the whole data pipeline, from cleaning and modeling data in SQL to the
-            Power BI reports on top. Each page answers one clear business question.
+            I turn raw data into clear business decisions — from cleaning and modeling in SQL to
+            building Power BI reports that answer real business questions.
           </p>
           <div className="hero-actions hero-enter" style={{ "--i": 1 } as CSSProperties}>
             <Button asChild variant="portfolio" size="lg">
@@ -168,14 +168,14 @@ function Index() {
   return (
     <main>
       <Hero />
-      <StorySection />
       <ProjectCarousel />
+      <StorySection />
       <section className="skills-section" aria-labelledby="skills-title">
         <div className="container">
           <div className="section-heading" data-reveal="line">
             <div>
               <span className="eyebrow">TOOLKIT</span>
-              <h2 id="skills-title" data-words aria-label="Power BI, DAX, SQL, and the rest.">
+              <h2 id="skills-title" data-words aria-label="My analytics toolkit.">
                 <SplitWords text="Power BI, DAX, SQL, and the rest." />
               </h2>
             </div>
